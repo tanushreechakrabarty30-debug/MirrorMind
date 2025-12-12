@@ -1,0 +1,5 @@
+{
+  "name": "MirrorMind",
+  "description": "An AI assistant that builds and persists a cognitive profile for each user, adapting its answers to their unique thinking style and preferences.",
+  "requestFramePermissions": []
+}
